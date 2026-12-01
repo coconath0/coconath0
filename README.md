@@ -12,24 +12,26 @@
 <h1 align="center">Hi, I'm Nathaly Ingol 🦦</h1>
 <h3 align="center">Software Developer . Web Developer . AI Enthusiast based in Austin, TX 🌸</h3>
 
-## About me
+## About me ˙ᵕ˙
 
-**Senior Computer Science student @ Texas State University**. Graduating May 2026  
+**MS Software Engineering** @ *UT Austin* - **Part-Time** - Incoming Spring 2027
+
+**BS Computer Science** @ *Texas State University*. Graduated May 2026  
 Minor in **Data Analytics**. Bilingual 🇺🇸🇵🇪
 
-I'm a full-stack developer and data enthusiast with a passion for building intuitive, scalable web apps and exploring AI/ML. I started my engineering journey at Universidad de Lima (Peru), transferred to TXST, and haven't stopped building since.
+I'm a Software Engineer and data enthusiast with a passion for building intuitive, scalable web apps and exploring AI. I started my engineering journey at Universidad de Lima (Peru), transferred to TXST, and haven't stopped building since. I'm currently in a Full-Time contract and going to pursue my Master's in a part-time program starting Spring 2027! ˙ᵕ˙
 
-> 🌸 Open to full-time roles in **Software Engineering**, **Web Development**, **Data Engineering**, or **AI/ML** - starting Summer 2026!
+> 🌸 Open to full-time roles in **Software Engineering**, **Web Development**, or **AI Software Engineer**! ˙ᵕ˙
 
 ## 🌸 I’m currently working on:
 
 | Project | Description | Stack |
 |---|---|---|
+| 🎨 CocoArt | Something is brewing... | Tech stack incoming ˙ᵕ˙ |
 | 🌐 [Personal Portfolio](https://nathalyingol.netlify.app/) | Fully custom portfolio with Gemini AI assistant, virtual resume & SEO | Astro, TypeScript, Tailwind CSS |
-| 🏦 SingleWallet | Full-stack group banking app with secure account management | Angular, Spring Boot, Java |
 | 🌤️ [OpenWeather Agent](https://github.com/coconath0/openweather-agent) | Agentic weather assistant with natural language queries | React, FastAPI, LangChain, Gemini |
-| 🐾 [Pet Adoption System](https://github.com/coconath0) | Full-stack app with REST API, CRUD ops & responsive UI | Node.js, JavaScript, HTML, CSS |
-
+| 🐾 [Pet Adoption System](https://github.com/coconath0) | Full-stack app - In progress |
+| 🏦 SingleWallet | Full-stack group banking app with secure account management | Angular, Spring Boot, Java |
 
 ## 🏆 Highlights
 
@@ -42,8 +44,7 @@ I'm a full-stack developer and data enthusiast with a passion for building intui
 ## 🌱 Interests:
 * Software Engineering
 * Web Development & UI/UX Design
-* Data Engineering
-* AI / ML Development
+* AI Development
 * Building things that are both functional *and* beautiful ✨
 
 ## 🛠️ Languages & Tools
@@ -101,7 +102,7 @@ I'm a full-stack developer and data enthusiast with a passion for building intui
 </div>
 
 
-## ✨ Fun Facts About Me
+## 🌷 Fun Facts About Me
 
 - 🍵 Matcha latte & tea enthusiast, always!!
 - 🎨 I draw!! Follow my art at [@coconath.png](https://www.instagram.com/coconath.png/)
@@ -111,7 +112,7 @@ I'm a full-stack developer and data enthusiast with a passion for building intui
 - 🌎 Peruana 🇵🇪 living in Texas - yes, the weather still surprises me
 
 
-## 📬 Let's Connect!
+## 📩 Let's Connect!
 
 <div align="center">
 
