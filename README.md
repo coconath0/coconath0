@@ -30,7 +30,7 @@ I'm a Software Engineer and data enthusiast with a passion for building intuitiv
 | 🎨 CocoArt | Something is brewing... | Tech stack incoming ˙ᵕ˙ |
 | 🌐 [Personal Portfolio](https://nathalyingol.netlify.app/) | Fully custom portfolio with Gemini AI assistant, virtual resume & SEO | Astro, TypeScript, Tailwind CSS |
 | 🌤️ [OpenWeather Agent](https://github.com/coconath0/openweather-agent) | Agentic weather assistant with natural language queries | React, FastAPI, LangChain, Gemini |
-| 🐾 [Pet Adoption System](https://github.com/coconath0) | Full-stack app - In progress |
+| 🐾 [Pet Adoption System](https://github.com/coconath0) | Full-stack app - In progress | In reconstruction... |
 | 🏦 SingleWallet | Full-stack group banking app with secure account management | Angular, Spring Boot, Java |
 
 ## 🏆 Highlights
